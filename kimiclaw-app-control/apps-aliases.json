@@ -1,0 +1,1386 @@
+{
+  "air.tv.douyu.android": [
+    "douyu",
+    "斗鱼"
+  ],
+  "cn.wps.moffice_eng": [
+    "WPS Office",
+    "kingsoft",
+    "WPS"
+  ],
+  "cn.xuexi.android": [
+    "xuexi",
+    "学习强国"
+  ],
+  "com.UCMobile": [
+    "uc",
+    "uc browser"
+  ],
+  "com.achievo.vipshop": [
+    "vip",
+    "唯品会"
+  ],
+  "com.adobe.reader": [
+    "acrobat",
+    "pdfreader"
+  ],
+  "com.agoda.mobile.consumer": [
+    "Agoda"
+  ],
+  "com.airbnb.android": [
+    "airbnb"
+  ],
+  "com.alibaba.aliexpress": [
+    "AliExpress"
+  ],
+  "com.alibaba.aliexpresshd": [
+    "aliexpress"
+  ],
+  "com.alibaba.android.rimet": [
+    "dingtalk",
+    "钉钉"
+  ],
+  "com.alibaba.tongyi": [
+    "tongyi",
+    "通义千问"
+  ],
+  "com.aliyun.mobile.uialias": [
+    "阿里云"
+  ],
+  "com.amazon.avod.thirdpartyclient": [
+    "amazon prime video",
+    "amazonprimevideo",
+    "prime video",
+    "primevideo"
+  ],
+  "com.amazon.mShop.android": [
+    "Amazon"
+  ],
+  "com.amazon.mShop.android.shopping": [
+    "amazon",
+    "amazon shopping",
+    "amz"
+  ],
+  "com.amazon.mp3": [
+    "amazonmusic"
+  ],
+  "com.android.bankabc": [
+    "abc",
+    "农业银行"
+  ],
+  "com.android.chrome": [
+    "chrome",
+    "google chrome",
+    "googlechrome"
+  ],
+  "com.anjuke.android.app": [
+    "安居客"
+  ],
+  "com.apple.android.music": [
+    "apple music",
+    "applemusic"
+  ],
+  "com.asana.app": [
+    "asana"
+  ],
+  "com.atlassian.android.confluence.core": [
+    "confluence"
+  ],
+  "com.atlassian.android.jira.core": [
+    "jira"
+  ],
+  "com.att.myWireless": [
+    "att",
+    "myatt"
+  ],
+  "com.autohome.main": [
+    "autohome",
+    "汽车之家"
+  ],
+  "com.autonavi.minimap": [
+    "amap",
+    "gaode",
+    "高德地图"
+  ],
+  "com.badoo.mobile": [
+    "badoo"
+  ],
+  "com.baidu.BaiduMap": [
+    "baidu map",
+    "baidumap",
+    "百度地图"
+  ],
+  "com.baidu.cloud": [
+    "百度智能云"
+  ],
+  "com.baidu.erbie": [
+    "wenxin",
+    "文心一言"
+  ],
+  "com.baidu.netdisk": [
+    "pan.baidu",
+    "百度网盘"
+  ],
+  "com.baidu.searchbox": [
+    "baidu",
+    "百度"
+  ],
+  "com.baidu.tieba": [
+    "tieba",
+    "百度贴吧"
+  ],
+  "com.baidu.translation": [
+    "百度翻译"
+  ],
+  "com.bankcomm.main": [
+    "bocom",
+    "交通银行"
+  ],
+  "com.bbk.appstore": [
+    "VIVO应用商店"
+  ],
+  "com.bestbuy.android": [
+    "bestbuy"
+  ],
+  "com.bilibili.comic": [
+    "哔哩哔哩漫画"
+  ],
+  "com.bitbucket.android": [
+    "bitbucket"
+  ],
+  "com.bjbk.im": [
+    "北京银行"
+  ],
+  "com.booking": [
+    "booking",
+    "Booking",
+    "booking.com"
+  ],
+  "com.brave.browser": [
+    "brave"
+  ],
+  "com.bumble.app": [
+    "bumble"
+  ],
+  "com.byd.auto.remote": [
+    "byd",
+    "比亚迪"
+  ],
+  "com.cainiao.wireless": [
+    "cainiao",
+    "菜鸟"
+  ],
+  "com.caixin.news": [
+    "财新"
+  ],
+  "com.canva.editor": [
+    "canva"
+  ],
+  "com.caocao.passenger": [
+    "曹操出行"
+  ],
+  "com.cbs.app": [
+    "cbs",
+    "paramountplus"
+  ],
+  "com.cebbank.im": [
+    "光大银行"
+  ],
+  "com.cgb.im": [
+    "广发银行"
+  ],
+  "com.chaozh.iReaderFree": [
+    "ireader",
+    "掌阅"
+  ],
+  "com.china.unicom.myuno": [
+    "unicom",
+    "中国联通"
+  ],
+  "com.chinamobile.mcloud": [
+    "chinamobile",
+    "中国移动"
+  ],
+  "com.chinamworld.bocmbci": [
+    "boc",
+    "中国银行"
+  ],
+  "com.chinamworld.main": [
+    "ccb",
+    "建设银行"
+  ],
+  "com.cib.im": [
+    "兴业银行"
+  ],
+  "com.citic.im": [
+    "中信银行"
+  ],
+  "com.citics.pbm": [
+    "citic",
+    "信e投"
+  ],
+  "com.cmbc.im": [
+    "民生银行"
+  ],
+  "com.cmbchina.ccd.pluto.customerView": [
+    "cmb",
+    "招商银行"
+  ],
+  "com.cmschina.stock": [
+    "招商证券"
+  ],
+  "com.codoon.gps": [
+    "codoon",
+    "咕咚"
+  ],
+  "com.costco.app.android": [
+    "costco"
+  ],
+  "com.crunchyroll.crunchyroid": [
+    "crunchyroll"
+  ],
+  "com.csc108.newpda": [
+    "中信建投"
+  ],
+  "com.ct.client": [
+    "telecom",
+    "中国电信"
+  ],
+  "com.ctrip.view": [
+    "ctrip",
+    "携程"
+  ],
+  "com.dangdang.buy2": [
+    "当当"
+  ],
+  "com.dd.doordash": [
+    "doordash"
+  ],
+  "com.deepseek.chat": [
+    "DeepSeek",
+    "深度求索"
+  ],
+  "com.deezer.android": [
+    "deezer"
+  ],
+  "com.dfzq.stock": [
+    "东方证券"
+  ],
+  "com.dianping.v1": [
+    "dianping",
+    "大众点评"
+  ],
+  "com.didapinche.booking": [
+    "didi"
+  ],
+  "com.discord": [
+    "dc",
+    "discord"
+  ],
+  "com.dish.mydish": [
+    "dish"
+  ],
+  "com.disney.disneyplus": [
+    "disney plus",
+    "disney+",
+    "disneyplus"
+  ],
+  "com.dongchedi.mobile": [
+    "dcd",
+    "懂车帝"
+  ],
+  "com.douban.frodo": [
+    "douban",
+    "豆瓣"
+  ],
+  "com.duckduckgo.mobile.android": [
+    "ddg",
+    "duckduckgo"
+  ],
+  "com.duowan.kiwi": [
+    "huya",
+    "虎牙直播"
+  ],
+  "com.eastmoney.android.berlin": [
+    "eastmoney",
+    "东方财富"
+  ],
+  "com.ebay.mobile": [
+    "eBay",
+    "ebay"
+  ],
+  "com.ebscn.stock": [
+    "ebscn",
+    "金阳光"
+  ],
+  "com.eg.android.AlipayGphone": [
+    "alipay",
+    "支付宝"
+  ],
+  "com.eleme": [
+    "eleme",
+    "饿了么"
+  ],
+  "com.evernote": [
+    "evernote"
+  ],
+  "com.evernote.yinxiang": [
+    "印象笔记"
+  ],
+  "com.expedia.bookings": [
+    "expedia"
+  ],
+  "com.facebook.katana": [
+    "facebook",
+    "fb"
+  ],
+  "com.facebook.lite": [
+    "facebooklite",
+    "fblite"
+  ],
+  "com.facebook.orca": [
+    "facebook messenger",
+    "messenger"
+  ],
+  "com.fenbi.android.solar": [
+    "粉笔"
+  ],
+  "com.foundersc.stock": [
+    "founder",
+    "小方"
+  ],
+  "com.funimation.now": [
+    "funimation"
+  ],
+  "com.gf.gfstocks": [
+    "广发易淘金"
+  ],
+  "com.github.android": [
+    "github"
+  ],
+  "com.gitlab.gitlab": [
+    "gitlab"
+  ],
+  "com.google.android.apps.docs": [
+    "drive",
+    "google drive",
+    "googledrive"
+  ],
+  "com.google.android.apps.docs.editors.docs": [
+    "docs",
+    "googledocs"
+  ],
+  "com.google.android.apps.docs.editors.sheets": [
+    "googlesheets",
+    "sheets"
+  ],
+  "com.google.android.apps.docs.editors.slides": [
+    "googleslides",
+    "slides"
+  ],
+  "com.google.android.apps.maps": [
+    "google maps",
+    "googlemaps",
+    "maps"
+  ],
+  "com.google.android.apps.messaging": [
+    "googlemessages",
+    "messages"
+  ],
+  "com.google.android.apps.photos": [
+    "google photos",
+    "googlephotos",
+    "photos"
+  ],
+  "com.google.android.apps.searchlite": [
+    "googlelite",
+    "googlesearchlite"
+  ],
+  "com.google.android.apps.tachyon": [
+    "duo",
+    "googlemeet",
+    "meet"
+  ],
+  "com.google.android.apps.walletnfcrel": [
+    "googlewallet",
+    "wallet"
+  ],
+  "com.google.android.apps.youtube.music": [
+    "youtube music",
+    "yt music"
+  ],
+  "com.google.android.calculator": [
+    "calculator",
+    "googlecalculator"
+  ],
+  "com.google.android.calendar": [
+    "calendar",
+    "google calendar",
+    "googlecalendar"
+  ],
+  "com.google.android.contacts": [
+    "contacts",
+    "googlecontacts"
+  ],
+  "com.google.android.deskclock": [
+    "alarmclock",
+    "clock"
+  ],
+  "com.google.android.dialer": [
+    "dialer",
+    "phone"
+  ],
+  "com.google.android.gm": [
+    "gmail",
+    "googlemail"
+  ],
+  "com.google.android.googlequicksearchbox": [
+    "google",
+    "google app"
+  ],
+  "com.google.android.keep": [
+    "google keep",
+    "googlekeep",
+    "keep"
+  ],
+  "com.google.android.youtube": [
+    "youtube",
+    "yt"
+  ],
+  "com.gorgeous.lite": [
+    "xingtu",
+    "醒图"
+  ],
+  "com.grindrapp.android": [
+    "grindr"
+  ],
+  "com.grubhub.android": [
+    "grubhub"
+  ],
+  "com.guanchazhe": [
+    "观察者网"
+  ],
+  "com.guosen.stock": [
+    "guosen",
+    "金太阳"
+  ],
+  "com.guotai.junan.guiyang": [
+    "国泰君安"
+  ],
+  "com.happyelements.AndroidAnimal": [
+    "开心消消乐"
+  ],
+  "com.hexin.plat.android": [
+    "ths",
+    "同花顺"
+  ],
+  "com.hihonor.appmarket": [
+    "荣耀应用市场"
+  ],
+  "com.htsc.mdc": [
+    "huatai",
+    "涨乐财富通"
+  ],
+  "com.htsec.android": [
+    "海通证券"
+  ],
+  "com.huawei.appmarket": [
+    "华为应用市场"
+  ],
+  "com.hulu.plus": [
+    "hulu"
+  ],
+  "com.hunantv.imgo.video": [
+    "mangotv",
+    "芒果TV"
+  ],
+  "com.hupu.shihuo": [
+    "shihuo",
+    "识货"
+  ],
+  "com.hxb.im": [
+    "华夏银行"
+  ],
+  "com.hypergryph.arknights": [
+    "明日方舟"
+  ],
+  "com.hzbk.im": [
+    "杭州银行"
+  ],
+  "com.icbc": [
+    "icbc",
+    "工商银行"
+  ],
+  "com.iflytek.spark.chat": [
+    "spark",
+    "讯飞星火"
+  ],
+  "com.immomo.faceu": [
+    "Faceu激萌"
+  ],
+  "com.immomo.momo": [
+    "momo",
+    "陌陌"
+  ],
+  "com.imo.android.imoim": [
+    "imo"
+  ],
+  "com.instacart.client": [
+    "instacart"
+  ],
+  "com.instagram.android": [
+    "ig",
+    "ins",
+    "instagram"
+  ],
+  "com.instagram.lite": [
+    "instagramlite"
+  ],
+  "com.intsig.BizCardReader": [
+    "名片全能王"
+  ],
+  "com.intsig.camscanner": [
+    "扫描全能王"
+  ],
+  "com.jd.jrapp": [
+    "京东金融"
+  ],
+  "com.jiemian.news": [
+    "界面新闻"
+  ],
+  "com.jingdong.app.mall": [
+    "jd",
+    "jingdong",
+    "京东"
+  ],
+  "com.job.android": [
+    "boss",
+    "BOSS直聘"
+  ],
+  "com.jsbk.im": [
+    "江苏银行"
+  ],
+  "com.keep.keep": [
+    "Keep"
+  ],
+  "com.kiloo.subwaysurf": [
+    "地铁跑酷"
+  ],
+  "com.klook": [
+    "Klook"
+  ],
+  "com.kmxs.reader": [
+    "fanqie",
+    "番茄小说"
+  ],
+  "com.kuaikan.comic": [
+    "快看漫画"
+  ],
+  "com.kuaishou.nebula": [
+    "kuaishou"
+  ],
+  "com.kugou.android": [
+    "酷狗音乐"
+  ],
+  "com.kugou.android.lite": [
+    "酷狗音乐极速版"
+  ],
+  "com.lemon.lv": [
+    "capcut",
+    "jianying",
+    "剪映"
+  ],
+  "com.lemon.lvoverseas": [
+    "capcut"
+  ],
+  "com.lianjia.beike": [
+    "beike",
+    "贝壳找房"
+  ],
+  "com.liepin.hybrid": [
+    "猎聘"
+  ],
+  "com.linkedin.android": [
+    "li",
+    "linkedin"
+  ],
+  "com.lizhi.fm": [
+    "荔枝FM"
+  ],
+  "com.lyft.android": [
+    "lyft"
+  ],
+  "com.macys.android": [
+    "macys"
+  ],
+  "com.meituan.merchant": [
+    "美团外卖商家版"
+  ],
+  "com.meituan.takeout": [
+    "美团外卖"
+  ],
+  "com.messenger.lite": [
+    "messengerlite"
+  ],
+  "com.miHoYo.GenshinImpact": [
+    "genshin",
+    "原神"
+  ],
+  "com.microsoft.emmx": [
+    "edge",
+    "microsoft edge"
+  ],
+  "com.microsoft.office.excel": [
+    "excel",
+    "microsoftexcel"
+  ],
+  "com.microsoft.office.outlook": [
+    "outlook"
+  ],
+  "com.microsoft.office.powerpoint": [
+    "microsoftpowerpoint",
+    "powerpoint"
+  ],
+  "com.microsoft.office.word": [
+    "microsoftword",
+    "word"
+  ],
+  "com.microsoft.teams": [
+    "microsoft teams",
+    "microsoftteams",
+    "teams"
+  ],
+  "com.microsoft.todos": [
+    "microsofttodo"
+  ],
+  "com.mihoyo.hkrpg": [
+    "sr",
+    "崩坏：星穹铁道"
+  ],
+  "com.mihoyo.hyperion": [
+    "mihoyo",
+    "米游社"
+  ],
+  "com.mint.health": [
+    "mint",
+    "薄荷健康"
+  ],
+  "com.mogujie": [
+    "蘑菇街"
+  ],
+  "com.monday.monday": [
+    "monday"
+  ],
+  "com.moonshot.kimi": [
+    "Kimi",
+    "moonshot"
+  ],
+  "com.mt.mtxx.mtxx": [
+    "meitu",
+    "美图秀秀"
+  ],
+  "com.nbbk.im": [
+    "宁波银行"
+  ],
+  "com.netease.cloudmusic": [
+    "netease music",
+    "wyy",
+    "网易云音乐"
+  ],
+  "com.netease.edu.hujiang": [
+    "沪江"
+  ],
+  "com.netease.newsreader.activity": [
+    "网易新闻"
+  ],
+  "com.netease.party": [
+    "eggy",
+    "蛋仔派对"
+  ],
+  "com.netflix.mediaclient": [
+    "netflix"
+  ],
+  "com.notion.id": [
+    "notion"
+  ],
+  "com.ok.android": [
+    "odnoklassniki",
+    "ok"
+  ],
+  "com.openai.chatgpt": [
+    "chatgpt",
+    "gpt",
+    "openai"
+  ],
+  "com.oppo.market": [
+    "OPPO软件商店"
+  ],
+  "com.p1.mobile.putong": [
+    "tantan",
+    "探探"
+  ],
+  "com.paypal.android.p2pmobile": [
+    "paypal"
+  ],
+  "com.peacocktv.peacockandroid": [
+    "peacock"
+  ],
+  "com.pinduoduo.lite": [
+    "拼多多极速版"
+  ],
+  "com.pinduoduo.mms": [
+    "拼多多商家版"
+  ],
+  "com.pingan.lifeinsurance": [
+    "平安金管家"
+  ],
+  "com.pingan.paces.cloud": [
+    "平安口袋银行"
+  ],
+  "com.pingan.stock": [
+    "平安证券"
+  ],
+  "com.pinterest": [
+    "pinterest"
+  ],
+  "com.psbc.im": [
+    "邮储银行"
+  ],
+  "com.qihoo360.mobilesafe": [
+    "360手机卫士"
+  ],
+  "com.qiyi.video": [
+    "iqiyi",
+    "爱奇艺"
+  ],
+  "com.quark.browser": [
+    "quark",
+    "夸克"
+  ],
+  "com.qunar.puppets": [
+    "qunar",
+    "去哪儿旅行"
+  ],
+  "com.reddit.frontpage": [
+    "reddit"
+  ],
+  "com.sankuai.meituan": [
+    "meituan",
+    "美团"
+  ],
+  "com.sankuai.meituan.dispatch": [
+    "美团骑手"
+  ],
+  "com.sdu.didi.psnger": [
+    "didi",
+    "滴滴"
+  ],
+  "com.sf.express": [
+    "sf",
+    "顺丰速运"
+  ],
+  "com.shazam.android": [
+    "shazam"
+  ],
+  "com.shbk.im": [
+    "上海银行"
+  ],
+  "com.shein.logistics": [
+    "SHEIN"
+  ],
+  "com.shizhuang.duwu.app": [
+    "dewu",
+    "得物"
+  ],
+  "com.showtime.standalone": [
+    "showtime"
+  ],
+  "com.sina.news": [
+    "新浪新闻"
+  ],
+  "com.sina.weibo": [
+    "weibo",
+    "微博"
+  ],
+  "com.skype.raider": [
+    "skype"
+  ],
+  "com.slack": [
+    "slack"
+  ],
+  "com.smile.gifmaker": [
+    "kuaishou",
+    "快手"
+  ],
+  "com.snapchat.android": [
+    "snap",
+    "snapchat"
+  ],
+  "com.snda.wifilocating": [
+    "WiFi万能钥匙"
+  ],
+  "com.sohu.inputmethod.sogou": [
+    "sogou",
+    "搜狗输入法"
+  ],
+  "com.soulapp.android": [
+    "Soul"
+  ],
+  "com.soundcloud.android": [
+    "soundcloud"
+  ],
+  "com.spdb.im": [
+    "浦发银行"
+  ],
+  "com.spotify.music": [
+    "spotify"
+  ],
+  "com.squareup.cash": [
+    "cashapp"
+  ],
+  "com.ss.android.article.news": [
+    "toutiao",
+    "今日头条"
+  ],
+  "com.ss.android.article.video": [
+    "xigua",
+    "西瓜视频"
+  ],
+  "com.ss.android.auto": [
+    "doubao",
+    "豆包"
+  ],
+  "com.ss.android.lark": [
+    "lark",
+    "飞书"
+  ],
+  "com.ss.android.ugc.aweme": [
+    "douyin",
+    "抖音"
+  ],
+  "com.ss.android.ugc.trill": [
+    "tiktoklite"
+  ],
+  "com.starz.starzplayandroid": [
+    "starz"
+  ],
+  "com.sto.express": [
+    "申通快递"
+  ],
+  "com.suning.mobile.ebuy": [
+    "suning",
+    "苏宁易购"
+  ],
+  "com.t3go.passenger": [
+    "T3出行"
+  ],
+  "com.tal.homework": [
+    "学而思"
+  ],
+  "com.taobao.idlefish": [
+    "xianyu",
+    "闲鱼"
+  ],
+  "com.taobao.seller": [
+    "seller",
+    "千牛"
+  ],
+  "com.taobao.taobao": [
+    "taobao",
+    "淘宝"
+  ],
+  "com.taptap": [
+    "TapTap"
+  ],
+  "com.target.ui": [
+    "target"
+  ],
+  "com.telegram.messenger": [
+    "telegram",
+    "tg"
+  ],
+  "com.temu": [
+    "Temu"
+  ],
+  "com.temu.android": [
+    "temu"
+  ],
+  "com.tencent.cloud": [
+    "腾讯云"
+  ],
+  "com.tencent.karaoke": [
+    "全民K歌"
+  ],
+  "com.tencent.karaoke.lite": [
+    "全民K歌极速版"
+  ],
+  "com.tencent.mm": [
+    "wechat",
+    "weixin",
+    "wx",
+    "微信"
+  ],
+  "com.tencent.mmwork": [
+    "wecom",
+    "企业微信"
+  ],
+  "com.tencent.mobileqq": [
+    "mobileqq",
+    "QQ",
+    "qq"
+  ],
+  "com.tencent.mtt": [
+    "qq browser"
+  ],
+  "com.tencent.news": [
+    "腾讯新闻"
+  ],
+  "com.tencent.qqlive": [
+    "tencent video",
+    "v.qq",
+    "腾讯视频"
+  ],
+  "com.tencent.qqmusic": [
+    "qq music",
+    "QQ音乐"
+  ],
+  "com.tencent.qqreader": [
+    "QQ阅读"
+  ],
+  "com.tencent.tmgp.cf": [
+    "穿越火线"
+  ],
+  "com.tencent.tmgp.cod": [
+    "使命召唤"
+  ],
+  "com.tencent.tmgp.jjhldz": [
+    "JJ斗地主"
+  ],
+  "com.tencent.tmgp.pubgmhd": [
+    "hpjy",
+    "和平精英"
+  ],
+  "com.tencent.tmgp.sgame": [
+    "pvp",
+    "王者荣耀"
+  ],
+  "com.tencent.tmgp.speedmobile": [
+    "QQ飞车"
+  ],
+  "com.tencent.tmgp.yys": [
+    "阴阳师"
+  ],
+  "com.tencent.translator": [
+    "腾讯翻译君"
+  ],
+  "com.tencent.wemeet.app": [
+    "tencent meeting",
+    "wemeet",
+    "腾讯会议"
+  ],
+  "com.tencent.wework": [
+    "wechat work",
+    "wecom"
+  ],
+  "com.tencent.yuanbao": [
+    "yuanbao",
+    "腾讯元宝"
+  ],
+  "com.tfzq.stock": [
+    "天风证券"
+  ],
+  "com.thepaper.mobile": [
+    "澎湃新闻"
+  ],
+  "com.ticktick.task": [
+    "ticktick"
+  ],
+  "com.tidal.android": [
+    "tidal"
+  ],
+  "com.tinder": [
+    "tinder"
+  ],
+  "com.tmall.wireless": [
+    "tmall",
+    "天猫"
+  ],
+  "com.tmobile.pr.mytmobile": [
+    "mytmobile",
+    "tmobile"
+  ],
+  "com.todoist": [
+    "todoist"
+  ],
+  "com.tongcheng.android": [
+    "tongcheng",
+    "同程旅行"
+  ],
+  "com.travelsky.travelskyfrsmobile": [
+    "航旅纵横"
+  ],
+  "com.trello": [
+    "trello"
+  ],
+  "com.trip": [
+    "Trip.com"
+  ],
+  "com.twitter.android": [
+    "tweet",
+    "twitter",
+    "x",
+    "x app"
+  ],
+  "com.ubercab": [
+    "uber"
+  ],
+  "com.ubercab.eats": [
+    "uber eats"
+  ],
+  "com.ucloud.android": [
+    "UCloud"
+  ],
+  "com.unionpay": [
+    "ysf",
+    "云闪付"
+  ],
+  "com.venmo": [
+    "venmo"
+  ],
+  "com.verizon.myverizon": [
+    "myverizon",
+    "verizon"
+  ],
+  "com.viber.voip": [
+    "viber"
+  ],
+  "com.vkontakte.android": [
+    "vk"
+  ],
+  "com.wallstreetcn.news": [
+    "华尔街见闻"
+  ],
+  "com.walmart.android": [
+    "walmart"
+  ],
+  "com.waze": [
+    "waze"
+  ],
+  "com.wbd.stream": [
+    "hbomax",
+    "max"
+  ],
+  "com.whatsapp": [
+    "wa",
+    "whatsapp"
+  ],
+  "com.whatsapp.w4b": [
+    "wabusiness",
+    "whatsappbusiness"
+  ],
+  "com.xiaomi.market": [
+    "应用商店",
+    "小米应用商店"
+  ],
+  "com.ximalaya.ting.android": [
+    "ximalaya",
+    "喜马拉雅"
+  ],
+  "com.xingin.xhs": [
+    "rednote",
+    "xhs",
+    "xiaohongshu",
+    "小红书"
+  ],
+  "com.xueersi.parents": [
+    "学而思培优"
+  ],
+  "com.xueqiu.android": [
+    "xueqiu",
+    "雪球"
+  ],
+  "com.xunlei.downloadprovider": [
+    "xunlei",
+    "迅雷"
+  ],
+  "com.xunmeng.pinduoduo": [
+    "pdd",
+    "pinduoduo",
+    "拼多多"
+  ],
+  "com.xyzq.stock": [
+    "兴业证券"
+  ],
+  "com.yandex.music": [
+    "yandexmusic"
+  ],
+  "com.yiche.autoeasy": [
+    "yiche",
+    "易车"
+  ],
+  "com.youdao.dict": [
+    "有道词典"
+  ],
+  "com.youku.phone": [
+    "youku",
+    "优酷"
+  ],
+  "com.yto.express": [
+    "圆通速递"
+  ],
+  "com.yuanfudao.homework": [
+    "猿辅导"
+  ],
+  "com.yunda.express": [
+    "韵达快递"
+  ],
+  "com.zhaopin.social": [
+    "智联招聘"
+  ],
+  "com.zhihu.android": [
+    "zhihu",
+    "知乎"
+  ],
+  "com.zhiliao.musically.livewallpaper": [
+    "tiktokwallpaper"
+  ],
+  "com.zhiliaoapp.musically": [
+    "tik tok",
+    "tiktok",
+    "tt"
+  ],
+  "com.zhipu.ai.chat": [
+    "zhipu",
+    "智谱清言"
+  ],
+  "com.zhuanzhuan.zz": [
+    "zhuanzhuan",
+    "转转"
+  ],
+  "com.zoom.us": [
+    "zoom"
+  ],
+  "com.zoosk.zoosk": [
+    "zoosk"
+  ],
+  "com.zto.express": [
+    "中通快递"
+  ],
+  "com.zuoyebang.homework": [
+    "作业帮"
+  ],
+  "ctrip.android.view": [
+    "ctrip"
+  ],
+  "me.ele": [
+    "eleme"
+  ],
+  "me.ele.component.navigator.NavigatorActivity": [
+    "饿了么商家版"
+  ],
+  "org.mozilla.firefox": [
+    "firefox"
+  ],
+  "org.qiyi.android.video.MainActivity": [
+    "爱奇艺极速版"
+  ],
+  "org.telegram.messenger": [
+    "telegram",
+    "tg"
+  ],
+  "org.thoughtcrime.securesms": [
+    "signal"
+  ],
+  "ru.mail.mailapp": [
+    "mailru"
+  ],
+  "tv.danmaku.bili": [
+    "哔哩哔哩",
+    "bili",
+    "Bilibili",
+    "bilibili",
+    "B站"
+  ],
+  "tv.twitch.android.app": [
+    "twitch"
+  ],
+  "us.zoom.videomeetings": [
+    "zoom"
+  ],
+  "com.coze.space": [
+    "coze",
+    "扣子"
+  ],
+  "com.android.browser": [
+    "浏览器"
+  ],
+  "com.android.calendar": [
+    "日历"
+  ],
+  "com.android.camera": [
+    "相机"
+  ],
+  "com.android.contacts": [
+    "电话",
+    "联系人"
+  ],
+  "com.android.deskclock": [
+    "时钟"
+  ],
+  "com.android.fileexplorer": [
+    "文件管理"
+  ],
+  "com.android.mms": [
+    "短信"
+  ],
+  "com.android.settings": [
+    "设置"
+  ],
+  "com.android.thememanager": [
+    "主题壁纸"
+  ],
+  "com.android.vending": [
+    "Play 商店"
+  ],
+  "com.mipay.wallet": [
+    "钱包"
+  ],
+  "com.miui.gallery": [
+    "相册"
+  ],
+  "com.miui.miservice": [
+    "服务与反馈"
+  ],
+  "com.android.soundrecorder": [
+    "录音机"
+  ],
+  "com.bytedance.android.doubaoime": [
+    "豆包输入法"
+  ],
+  "com.bytedance.dreamina": [
+    "即梦AI"
+  ],
+  "com.commercepro.and": [
+    "小云雀"
+  ],
+  "com.github.kr328.clash": [
+    "Clash"
+  ],
+  "com.google.android.apps.youtube.producer": [
+    "YT Create"
+  ],
+  "com.kwai.videoeditor": [
+    "快影"
+  ],
+  "com.luna.music": [
+    "汽水音乐"
+  ],
+  "com.miui.calculator": [
+    "计算器"
+  ],
+  "com.miui.notes": [
+    "笔记"
+  ],
+  "com.miui.weather2": [
+    "天气"
+  ],
+  "com.xiaomi.scanner": [
+    "AI扫描"
+  ],
+  "com.android.providers.downloads.ui": [
+    "下载管理"
+  ],
+  "com.android.stk": [
+    "中国广电"
+  ],
+  "com.miui.player": [
+    "音乐"
+  ],
+  "com.miui.securitycenter": [
+    "手机管家"
+  ],
+  "com.miui.video": [
+    "小米视频"
+  ],
+  "com.miui.voiceassist": [
+    "超级小爱"
+  ],
+  "ai.x.grok": [
+    "Grok"
+  ],
+  "app.podcast.cosmos": [
+    "小宇宙"
+  ],
+  "com.android.email": [
+    "电子邮件"
+  ],
+  "com.dragon.read": [
+    "番茄免费小说"
+  ],
+  "com.duokan.phone.remotecontroller": [
+    "万能遥控"
+  ],
+  "com.duokan.reader": [
+    "多看"
+  ],
+  "com.falemon.fastlemon": [
+    "快柠檬"
+  ],
+  "com.google.android.apps.bard": [
+    "Gemini"
+  ],
+  "com.google.android.apps.labs.language.tailwind": [
+    "NotebookLM"
+  ],
+  "com.hpbr.bosszhipin": [
+    "BOSS直聘"
+  ],
+  "com.kylin.read": [
+    "红果免费漫剧"
+  ],
+  "com.larus.nova": [
+    "豆包"
+  ],
+  "com.miui.compass": [
+    "指南针"
+  ],
+  "com.miui.screenrecorder": [
+    "屏幕录制"
+  ],
+  "com.miui.virtualsim": [
+    "全球上网"
+  ],
+  "com.moonshot.kimichat": [
+    "Kimi"
+  ],
+  "com.moonshot.kimiclaw": [
+    "Kimi Claw"
+  ],
+  "com.phoenix.read": [
+    "红果免费短剧"
+  ],
+  "com.ss.android.article.lite": [
+    "今日头条极速版"
+  ],
+  "com.ss.android.ugc.aweme.hubble": [
+    "AI抖音"
+  ],
+  "com.ss.android.yumme.video": [
+    "抖音精选"
+  ],
+  "com.tencent.hunyuan.app.chat": [
+    "元宝"
+  ],
+  "com.xiaomi.gamecenter": [
+    "游戏中心"
+  ],
+  "com.xs.fm": [
+    "番茄畅听"
+  ],
+  "io.legado.app.release": [
+    "阅读"
+  ],
+  "mark.via": [
+    "Via"
+  ]
+}

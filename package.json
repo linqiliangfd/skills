@@ -1,0 +1,8 @@
+{
+  "name": "douyin-ops",
+  "version": "1.4.0",
+  "description": "抖音短视频运营助手 - 覆盖标题生成、脚本创作、选题研究、封面设计、数据分析、粉丝互动、算法理解等核心场景",
+  "main": "index.js",
+  "keywords": ["抖音", "短视频", "运营", "AI"],
+  "author": "小遇AI实验室"
+}
